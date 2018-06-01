@@ -1,4 +1,4 @@
-**# Analytical Writing:**
+# `**Analytical Writing**`
 
 1.  Take the issue/argument apart 
 -Identify the topic – the broad subject. 
